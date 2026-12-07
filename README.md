@@ -16,21 +16,27 @@ Personal blog to organize notes and ideas build with Astro and deployed to Cloud
 
 ## Installation
 
-1. Clone
-   ```sh
-   git clone https://github.com/DarioArzaba/site-dar
-   cd site-dar
-   ```
-2. Install
-   ```sh
-   npm install
-   npm rebuild
-   ```
-3. Deploy
-   ```sh
-   npm run build
-   npm run dev
-   ```
+1. Clone the repo (requires Node.js 22.12 or newer)
+```sh
+git clone https://github.com/DarioArzaba/site-dar
+cd site-dar
+```
+2. Install dependencies
+```sh
+npm install
+```
+3. Run the development server
+```sh
+npm run dev
+```
+4. Preview the production build locally with Wrangler
+```sh
+npm run preview
+```
+5. Deploy to Cloudflare
+```sh
+npm run deploy
+```
 
 ## Usage
 
